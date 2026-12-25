@@ -97,7 +97,7 @@ This adds a separate job on `ubuntu-22.04` that installs uv via the shell script
 
 | Input | Type | Default | Description |
 | --- | --- | --- | --- |
-| `support-python-versions` | `string` | `"[ '3.14', '3.13', '3.12', '3.11', '3.10' ]"` | JSON array of Python versions for the main matrix |
+| `support-python-versions` | `string` | `"[ '3.15', '3.14', '3.13', '3.12', '3.11', '3.10' ]"` | JSON array of Python versions for the main matrix |
 | `support-os` | `string` | `"[ 'ubuntu-latest', 'windows-latest' ]"` | JSON array of runner labels for the main matrix. Ubuntu and Windows labels are supported; other runners run tests in their default shell but are untested. |
 | `is-supporting-python-3-7-in-linux` | `boolean` | `false` | When `true`, enables an additional job on Ubuntu 22.04 for Python 3.7 |
 | `setup-command-linux` | `string` | `''` | Command run on Linux runners (bash) after checkout, before uv — for installing system tools like `ffmpeg`. Empty = skipped. Also runs in the Python 3.7 legacy job. |
